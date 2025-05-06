@@ -3,7 +3,7 @@
 Welcome to the The_Ophidian_Playground Wiki!
 
 1. [What is The Ophidian?](https://github.com/elefler1/The_Ophidian/wiki/What-is-The-Ophidian%3F)
-2. What is the goal of The Ophidian Playground
+2. [What is the goal of The Ophidian?](https://github.com/elefler1/The_Ophidian/wiki/What-is-the-goal-of-The-Ophidian-Playground%3F)
 3. How 
 
 
