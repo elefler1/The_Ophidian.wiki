@@ -1,0 +1,3 @@
+Our goal is to provide an upscale style experience with a modest and welcoming atmosphere. 
+
+Every customer who walks through our doors is deserving of a luxurious experience, no matter their status. We cater to novices and experts, collectors and minimalists, young and old, and everyone in between. Every employee should be knowledgeable, warm, and confident. We want our website to portray this goal and display pride and elegance. 
